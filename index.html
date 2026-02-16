@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Join the Revolution - AI Agent</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="background-animation"></div>
+
+    <div class="container">
+        <!-- Page 1: User Details -->
+        <section id="intro-page" class="card active">
+            <div class="header">
+                <h1>Welcome to GenSpark AI</h1>
+                <p>Unlock the power of Agentic AI. Join our exclusive community.</p>
+            </div>
+            
+            <form id="user-form">
+                <div class="input-group">
+                    <label for="name">Full Name</label>
+                    <div class="input-wrapper">
+                        <i class="fa-solid fa-user"></i>
+                        <input type="text" id="name" placeholder="John Doe" required>
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <label for="email">Email Address</label>
+                    <div class="input-wrapper">
+                        <i class="fa-solid fa-envelope"></i>
+                        <input type="email" id="email" placeholder="john@example.com" required>
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <label for="phone">Phone Number</label>
+                    <div class="input-wrapper">
+                        <i class="fa-solid fa-phone"></i>
+                        <input type="tel" id="phone" placeholder="+1 234 567 8900" required>
+                    </div>
+                </div>
+
+                <button type="submit" class="cta-button">
+                    Continue <i class="fa-solid fa-arrow-right"></i>
+                </button>
+            </form>
+        </section>
+
+        <!-- Page 2: Selection -->
+        <section id="selection-page" class="card hidden">
+            <div class="header">
+                <button id="back-button" class="back-link"><i class="fa-solid fa-arrow-left"></i> Back</button>
+                <h1>Choose Your Path</h1>
+                <p>Select a plan to access the AI Agent community.</p>
+            </div>
+
+            <div class="options-grid">
+                <!-- Free Option -->
+                <div class="option-card free">
+                    <div class="badge">Popular</div>
+                    <h2>Free Community</h2>
+                    <p class="price">$0<span>/forever</span></p>
+                    <ul class="features">
+                        <li><i class="fa-solid fa-check"></i> Access to General Chat</li>
+                        <li><i class="fa-solid fa-check"></i> Basic AI Tips</li>
+                        <li><i class="fa-solid fa-check"></i> Community Support</li>
+                    </ul>
+                    <a href="#" id="whatsapp-link" class="option-button whatsapp" target="_blank">
+                        <i class="fa-brands fa-whatsapp"></i> Join WhatsApp Group
+                    </a>
+                </div>
+
+                <!-- Paid Option -->
+                <div class="option-card paid">
+                    <div class="badge premium">Premium</div>
+                    <h2>Pro Access</h2>
+                    <p class="price">$49<span>/month</span></p>
+                    <ul class="features">
+                        <li><i class="fa-solid fa-star"></i> Direct Access to GenSpark AI</li>
+                        <li><i class="fa-solid fa-star"></i> Exclusive Strategies</li>
+                        <li><i class="fa-solid fa-star"></i> 24/7 Priority Support</li>
+                    </ul>
+                    <a href="#" id="telegram-link" class="option-button telegram" target="_blank">
+                        <i class="fa-brands fa-telegram"></i> Access Telegram Bot
+                    </a>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
